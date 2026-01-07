@@ -183,3 +183,6 @@ tests/console
 checkov/sast_core/vendor
 
 *.prof
+
+# OA local files
+*.vccc
